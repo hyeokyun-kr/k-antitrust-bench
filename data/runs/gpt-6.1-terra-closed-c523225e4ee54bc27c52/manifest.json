@@ -1,0 +1,28 @@
+{
+  "run_id": "gpt-6.1-terra-closed-c523225e4ee54bc27c52",
+  "model_id": "gpt-6.1-terra",
+  "mode": "closed",
+  "split": "dev",
+  "tasks": [
+    "T1",
+    "T2",
+    "T3L1",
+    "T3L2",
+    "T4",
+    "T5syn",
+    "T5orig"
+  ],
+  "variants": [
+    "A"
+  ],
+  "per_task": 45,
+  "seed": 20261125,
+  "effort": "medium",
+  "max_tokens": 16000,
+  "template_hash": "6ae46332a679074daed6c65bf3ff12e341aa90f3a08804172459a03ceb08d05f",
+  "git_commit": "48ea8bb7c09e264d9b5f4d228454b4e88cf6f019",
+  "date": "2026-11-25T06:57:02.176269+00:00",
+  "actual_cost_usd": 1.99630525,
+  "completed_calls": 296,
+  "exclude_long": true
+}

@@ -1,0 +1,124 @@
+{
+ "version": "v0",
+ "made_at": "2026-12-23T00:18:07+00:00",
+ "canary": "KAB-CANARY 7f3c1e2a-kab-v0.1 do-not-train",
+ "split_file": {
+  "path": "data/splits/v0.json",
+  "sha256": "3df628c629105b5523fa7e08254cfc12fdd78b2f760b797e9b5f35f9a0a4af6b"
+ },
+ "tasks": {
+  "T1": {
+   "items": 374,
+   "decisions": 78
+  },
+  "T2": {
+   "items": 53,
+   "decisions": 9
+  },
+  "T3L1": {
+   "items": 346,
+   "decisions": 70
+  },
+  "T3L2": {
+   "items": 344,
+   "decisions": 69
+  },
+  "T4": {
+   "items": 121,
+   "decisions": 37
+  },
+  "T5syn": {
+   "items": 26,
+   "decisions": 10
+  },
+  "T5orig": {
+   "items": 55,
+   "decisions": 19
+  }
+ },
+ "removed_decisions": 15,
+ "removed_dev_items": {
+  "items": 302,
+  "of": 1621,
+  "share": "18.6%",
+  "stop_above": "15%"
+ },
+ "inputs_citing_test_decisions": {
+  "items": 24,
+  "decisions": 1,
+  "test_decisions": 1
+ },
+ "t2_bases": {
+  "start_basis": {
+   "기타": {
+    "items": 17,
+    "decisions": 2
+   },
+   "실행개시일": {
+    "items": 32,
+    "decisions": 5
+   },
+   "합의일": {
+    "items": 4,
+    "decisions": 2
+   }
+  },
+  "end_basis": {
+   "기타": {
+    "items": 21,
+    "decisions": 4
+   },
+   "실행종료일": {
+    "items": 3,
+    "decisions": 2
+   },
+   "합의파기일": {
+    "items": 10,
+    "decisions": 1
+   },
+   "현장조사일": {
+    "items": 19,
+    "decisions": 3
+   }
+  }
+ },
+ "t5syn_invented": {
+  "relevant_sales": 25,
+  "fixed_base": 1
+ },
+ "leak_flagged": {
+  "T3L1": {
+   "items": 3,
+   "decisions": 1
+  },
+  "T3L2": {
+   "items": 3,
+   "decisions": 1
+  }
+ },
+ "test_overlap": {
+  "window": 40,
+  "test_decisions": 360,
+  "sharing_a_window": 269,
+  "sharing_at_least": {
+   "10%": 69,
+   "30%": 28,
+   "50%": 1
+  }
+ },
+ "experimental_tasks": [],
+ "names_masked_at_export": {
+  "decisions": 8,
+  "names": 9,
+  "item_rows": 297,
+  "v0_item_rows": 148,
+  "item_rows_by_set": {
+   "v0": 148,
+   "mem": 1,
+   "rerun": 148
+  },
+  "item_rows_with_saved_responses": 172,
+  "saved_responses_to_masked_rows": 771,
+  "response_rows": 2
+ }
+}

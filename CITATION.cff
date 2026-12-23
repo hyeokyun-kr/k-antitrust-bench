@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+type: software
+title: "k-antitrust-bench"
+abstract: >-
+  A benchmark built from cartel decisions of the Korea Fair Trade Commission.
+  Models get parts of a decision with the commission's conclusions removed or
+  masked (the facts, the adjustment passages or the calculation conditions)
+  and give the applied articles, the violation period, the gravity grade and
+  base rate, the fine adjustments and the fine; answers are scored by exact
+  match or band checks against the decision. v0.1 publishes the
+  development set and a hash of the test set. Code under MIT, data under
+  CC BY 4.0.
+authors:
+  - family-names: "Yun"
+    given-names: "Hyeok"
+version: "0.1.0"
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/hyeokyun-kr/k-antitrust-bench"
+keywords:
+  - benchmark
+  - competition law
+  - antitrust
+  - cartel
+  - Korea Fair Trade Commission
+  - large language models

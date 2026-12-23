@@ -1,0 +1,25 @@
+{
+  "run_id": "claude-sonnet-5-5-closed-6f9371e238ea40d8839b",
+  "model_id": "claude-sonnet-5-5",
+  "mode": "closed",
+  "split": "dev",
+  "tasks": [
+    "T5orig",
+    "T5syn"
+  ],
+  "variants": [
+    "A"
+  ],
+  "per_task": null,
+  "seed": 20261125,
+  "effort": "medium",
+  "max_tokens": 16000,
+  "template_hash": "6ae46332a679074daed6c65bf3ff12e341aa90f3a08804172459a03ceb08d05f",
+  "git_commit": "0c5cb8c14f50feb0b41472d1764d18dd9019e6dd",
+  "date": "2026-11-26T05:30:00.989641+00:00",
+  "actual_cost_usd": 0.3972779999999999,
+  "completed_calls": 75,
+  "exclude_long": true,
+  "item_set": "rules_fictional",
+  "derived_template_hash": "6b622c74ea48e0094c479ceedf4b3fecb823310f2b2f8cd98022a628fca208aa"
+}

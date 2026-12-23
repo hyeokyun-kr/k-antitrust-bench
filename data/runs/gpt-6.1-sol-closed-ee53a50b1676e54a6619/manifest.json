@@ -1,0 +1,26 @@
+{
+  "run_id": "gpt-6.1-sol-closed-ee53a50b1676e54a6619",
+  "model_id": "gpt-6.1-sol",
+  "mode": "closed",
+  "split": "dev",
+  "tasks": [
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "variants": [
+    "A"
+  ],
+  "per_task": null,
+  "seed": 20261125,
+  "effort": "medium",
+  "max_tokens": 16000,
+  "template_hash": "6ae46332a679074daed6c65bf3ff12e341aa90f3a08804172459a03ceb08d05f",
+  "git_commit": "624bcd2d32a305de17507917696b365362f0974a",
+  "date": "2026-11-26T06:47:55.351864+00:00",
+  "actual_cost_usd": 1.915777999999999,
+  "completed_calls": 267,
+  "exclude_long": true,
+  "item_set": "mem",
+  "derived_template_hash": "ba95d6988da689d75f58ff1fd58993c286f7bcc4c2d5d0fd1d8341c6f7474eac"
+}

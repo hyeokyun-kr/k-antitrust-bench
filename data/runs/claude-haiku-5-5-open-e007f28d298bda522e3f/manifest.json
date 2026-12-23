@@ -1,0 +1,30 @@
+{
+  "run_id": "claude-haiku-5-5-open-e007f28d298bda522e3f",
+  "model_id": "claude-haiku-5-5",
+  "mode": "open",
+  "split": "dev",
+  "tasks": [
+    "T1",
+    "T2",
+    "T3L1",
+    "T3L2",
+    "T4",
+    "T5syn",
+    "T5orig"
+  ],
+  "variants": [
+    "A"
+  ],
+  "per_task": 45,
+  "seed": 20261125,
+  "effort": "medium",
+  "max_tokens": 16000,
+  "template_hash": "6ae46332a679074daed6c65bf3ff12e341aa90f3a08804172459a03ceb08d05f",
+  "git_commit": "0c5cb8c14f50feb0b41472d1764d18dd9019e6dd",
+  "date": "2026-11-26T05:53:06.922017+00:00",
+  "actual_cost_usd": 0.71766836,
+  "completed_calls": 296,
+  "exclude_long": true,
+  "item_set": "v0",
+  "derived_template_hash": "6b622c74ea48e0094c479ceedf4b3fecb823310f2b2f8cd98022a628fca208aa"
+}

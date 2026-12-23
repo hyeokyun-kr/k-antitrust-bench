@@ -1,0 +1,28 @@
+{
+  "run_id": "claude-opus-5-5-closed-7e2755de6887a5d7005b",
+  "model_id": "claude-opus-5-5",
+  "mode": "closed",
+  "split": "dev",
+  "tasks": [
+    "T1",
+    "T2",
+    "T3L1",
+    "T3L2",
+    "T4"
+  ],
+  "variants": [
+    "A"
+  ],
+  "per_task": 45,
+  "seed": 20261125,
+  "effort": "medium",
+  "max_tokens": 16000,
+  "template_hash": "6ae46332a679074daed6c65bf3ff12e341aa90f3a08804172459a03ceb08d05f",
+  "git_commit": "0c5cb8c14f50feb0b41472d1764d18dd9019e6dd",
+  "date": "2026-11-26T05:47:04.893379+00:00",
+  "actual_cost_usd": 10.311022599999998,
+  "completed_calls": 223,
+  "exclude_long": true,
+  "item_set": "rerun",
+  "derived_template_hash": "6b622c74ea48e0094c479ceedf4b3fecb823310f2b2f8cd98022a628fca208aa"
+}

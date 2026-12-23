@@ -1,0 +1,1618 @@
+{
+  "title": "열린책 평가에 쓰는 공정거래법·시행령과 과징금 고시 표",
+  "fetched": "2026-11-25",
+  "covered_from": "2015-01-01",
+  "covered_through": "2026-12-31",
+  "history_urls": {
+    "law": "https://www.law.go.kr/LSW/lsHstListR.do?lsiSeq=290153&lsId=001591",
+    "decree": "https://www.law.go.kr/LSW/lsHstListR.do?lsiSeq=284737&lsId=003440"
+  },
+  "scope": "공정거래법 제19조·제22조와 현행 제40조·제43조, 그 시행령의 과징금 관련 제9조·제10조·제61조와 현행 제13조·제50조·제84조. 2015년 첫날에 시행 중이던 법률부터 2026년 말까지 연혁에 표시된 판을 담았다.",
+  "html_to_text": "국가법령정보센터 일반 HTML 본문에서 해당 조문의 문단을 순서대로 옮겼다. 링크·선택 상자·위임행정규칙 아이콘 등 화면 요소를 빼고 HTML 공백을 정리했다. 조문 글자와 개정 표시는 그대로 두었다. 해시는 저장한 UTF-8 파일 기준이다.",
+  "notes": [
+    "법령 연혁은 시행일이 늦은 판부터 적었다. 시행일이 같은 판은 국가법령정보센터 연혁의 위쪽 판을 쓴다. 같은 날의 다른 판도 목록에 적었고, 조문이 같으면 같은 파일을 가리킨다.",
+    "위반 종료일에 따라 같은 의결일에도 적용되는 고시 판이 달라질 수 있다. 문항 입력에는 위반 종료일이 없으므로 v0에서는 의결일에 시행 중인 판을 쓴다. 법령도 의결일 기준으로 보여 준다.",
+    "계획 1의 고시 본문 Ⅲ과 Ⅳ를 발췌한다. 고시 본문에 없던 부당한 공동행위의 부과기준율·부과기준금액 표는 공식 HTML에 표시된 그림에서 수치와 문구를 옮겼다. 대상 조항 번호와 표 구분을 붙이고 표의 칸과 줄바꿈을 텍스트로 표시했다.",
+    "열린책 참고 자료에는 고시의 ‘의결일’과 ‘의결서’를 비롯한 원문 문구를 그대로 옮긴다.",
+    "계획 1 계산기가 고시 판을 고를 수 있는 첫날은 2015-10-07이다. 그 전 날짜는 법률 번호를 조회할 수 있고 고시를 포함한 묶음은 만들 수 없다."
+  ],
+  "gaps": [
+    {
+      "article": "구 시행령 제61조의 별표 2",
+      "what": "과징금의 부과기준을 정한 별표 2는 저장하지 않았다."
+    },
+    {
+      "article": "현행 시행령 제84조의 별표 6",
+      "what": "과징금의 부과기준을 정한 별표 6은 저장하지 않았다."
+    }
+  ],
+  "law": [
+    {
+      "version": "제22043호",
+      "issued": "2026-09-29",
+      "effective_from": "2026-10-02",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290153&efYd=20261002&ancYd=20260929&ancNo=22043&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2026-10-02_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2026-10-02_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제21857호",
+      "issued": "2026-08-04",
+      "effective_from": "2026-10-02",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288605&efYd=20261002&ancYd=20260804&ancNo=21857&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2026-10-02_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2026-10-02_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제21644호",
+      "issued": "2026-05-12",
+      "effective_from": "2026-05-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=285951&efYd=20260512&ancYd=20260512&ancNo=21644&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2026-05-12_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2026-05-12_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제21066호",
+      "issued": "2025-10-01",
+      "effective_from": "2025-10-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=277327&efYd=20251001&ancYd=20251001&ancNo=21066&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2025-10-01_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2025-10-01_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제21065호",
+      "issued": "2025-10-01",
+      "effective_from": "2025-10-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=277231&efYd=20251001&ancYd=20251001&ancNo=21065&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2025-10-01_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2025-10-01_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제20711호",
+      "issued": "2025-01-21",
+      "effective_from": "2025-04-22",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=268617&efYd=20250422&ancYd=20250121&ancNo=20711&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2025-04-22_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2025-04-22_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제20712호",
+      "issued": "2025-01-21",
+      "effective_from": "2025-01-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=268291&efYd=20250121&ancYd=20250121&ancNo=20712&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2025-01-21_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2025-01-21_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제20239호",
+      "issued": "2024-02-06",
+      "effective_from": "2024-08-07",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259971&efYd=20240807&ancYd=20240206&ancNo=20239&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-08-07_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-08-07_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19990호",
+      "issued": "2024-01-09",
+      "effective_from": "2024-07-10",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=258491&efYd=20240710&ancYd=20240109&ancNo=19990&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-07-10_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-07-10_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19510호",
+      "issued": "2023-06-20",
+      "effective_from": "2024-06-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=251983&efYd=20240621&ancYd=20230620&ancNo=19510&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-06-21_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-06-21_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제20239호",
+      "issued": "2024-02-06",
+      "effective_from": "2024-02-09",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259971&efYd=20240209&ancYd=20240206&ancNo=20239&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-02-09_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-02-09_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19617호",
+      "issued": "2023-08-08",
+      "effective_from": "2024-02-09",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=253355&efYd=20240209&ancYd=20230808&ancNo=19617&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-02-09_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-02-09_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제20239호",
+      "issued": "2024-02-06",
+      "effective_from": "2024-02-06",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259971&efYd=20240206&ancYd=20240206&ancNo=20239&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2024-02-06_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2024-02-06_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19510호",
+      "issued": "2023-06-20",
+      "effective_from": "2023-12-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=251983&efYd=20231221&ancYd=20230620&ancNo=19510&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2023-12-21_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2023-12-21_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19504호",
+      "issued": "2023-06-20",
+      "effective_from": "2023-12-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=251937&efYd=20231221&ancYd=20230620&ancNo=19504&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2023-12-21_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2023-12-21_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제19510호",
+      "issued": "2023-06-20",
+      "effective_from": "2023-06-20",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=251983&efYd=20230620&ancYd=20230620&ancNo=19510&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2023-06-20_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2023-06-20_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제17799호",
+      "issued": "2020-12-29",
+      "effective_from": "2022-12-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=224973&efYd=20221230&ancYd=20201229&ancNo=17799&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2022-12-30_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2022-12-30_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제18661호",
+      "issued": "2021-12-28",
+      "effective_from": "2022-06-29",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=238289&efYd=20220629&ancYd=20211228&ancNo=18661&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2022-06-29_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2022-06-29_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제17799호",
+      "issued": "2020-12-29",
+      "effective_from": "2021-12-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=224973&efYd=20211230&ancYd=20201229&ancNo=17799&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제40조",
+          "file": "법조문/2021-12-30_제40조.txt",
+          "sha256": "f09580f9908ecec46f23873912e71fe04d5acdf90936ab7abcd99f8782ae61c6"
+        },
+        {
+          "article": "제43조",
+          "file": "법조문/2021-12-30_제43조.txt",
+          "sha256": "fce357a38ef029b1c75cd16817066b4d94901fbf79b5999653821b153091e10b"
+        }
+      ]
+    },
+    {
+      "version": "제17290호",
+      "issued": "2020-05-19",
+      "effective_from": "2021-05-20",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218039&efYd=20210520&ancYd=20200519&ancNo=17290&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2021-05-20_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2021-05-20_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제16998호",
+      "issued": "2020-02-11",
+      "effective_from": "2020-08-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214207&efYd=20200812&ancYd=20200211&ancNo=16998&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2020-08-12_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2020-08-12_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제15784호",
+      "issued": "2018-09-18",
+      "effective_from": "2019-09-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=204514&efYd=20190919&ancYd=20180918&ancNo=15784&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2019-09-19_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2019-09-19_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제15784호",
+      "issued": "2018-09-18",
+      "effective_from": "2019-03-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=204514&efYd=20190319&ancYd=20180918&ancNo=15784&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2019-03-19_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2019-03-19_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제15694호",
+      "issued": "2018-06-12",
+      "effective_from": "2018-06-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=203794&efYd=20180612&ancYd=20180612&ancNo=15694&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2018-06-12_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2018-06-12_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제15014호",
+      "issued": "2017-10-31",
+      "effective_from": "2017-10-31",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198534&efYd=20171031&ancYd=20171031&ancNo=15014&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2017-10-31_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2017-10-31_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14813호",
+      "issued": "2017-04-18",
+      "effective_from": "2017-10-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=193452&efYd=20171019&ancYd=20170418&ancNo=14813&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2017-10-19_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2017-10-19_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14839호",
+      "issued": "2017-07-26",
+      "effective_from": "2017-07-26",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195306&efYd=20170726&ancYd=20170726&ancNo=14839&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2017-07-26_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2017-07-26_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14813호",
+      "issued": "2017-04-18",
+      "effective_from": "2017-07-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=193452&efYd=20170719&ancYd=20170418&ancNo=14813&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2017-07-19_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2017-07-19_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14813호",
+      "issued": "2017-04-18",
+      "effective_from": "2017-04-18",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=193452&efYd=20170418&ancYd=20170418&ancNo=14813&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2017-04-18_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2017-04-18_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14137호",
+      "issued": "2016-03-29",
+      "effective_from": "2016-09-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=182148&efYd=20160930&ancYd=20160329&ancNo=14137&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2016-09-30_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2016-09-30_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14127호",
+      "issued": "2016-03-29",
+      "effective_from": "2016-09-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=182130&efYd=20160930&ancYd=20160329&ancNo=14127&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2016-09-30_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2016-09-30_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14122호",
+      "issued": "2016-03-29",
+      "effective_from": "2016-09-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=182103&efYd=20160930&ancYd=20160329&ancNo=14122&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2016-09-30_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2016-09-30_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14137호",
+      "issued": "2016-03-29",
+      "effective_from": "2016-03-29",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=182148&efYd=20160329&ancYd=20160329&ancNo=14137&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2016-03-29_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2016-03-29_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제14075호",
+      "issued": "2016-03-18",
+      "effective_from": "2016-03-18",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=181813&efYd=20160318&ancYd=20160318&ancNo=14075&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2016-03-18_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2016-03-18_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제13450호",
+      "issued": "2015-07-24",
+      "effective_from": "2015-09-25",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=173349&efYd=20150925&ancYd=20150724&ancNo=13450&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2015-09-25_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2015-09-25_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제13450호",
+      "issued": "2015-07-24",
+      "effective_from": "2015-07-24",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=173349&efYd=20150724&ancYd=20150724&ancNo=13450&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2015-07-24_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2015-07-24_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제13071호",
+      "issued": "2015-01-20",
+      "effective_from": "2015-01-20",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=167432&efYd=20150120&ancYd=20150120&ancNo=13071&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2015-01-20_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2015-01-20_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    },
+    {
+      "version": "제12708호",
+      "issued": "2014-05-28",
+      "effective_from": "2014-11-29",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=154288&efYd=20141129&ancYd=20140528&ancNo=12708&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제19조",
+          "file": "법조문/2014-11-29_제19조.txt",
+          "sha256": "65afd6b4445f91dff6ec443556ae7c5ee2e4b484611ae4e3a4174173d3b6be64"
+        },
+        {
+          "article": "제22조",
+          "file": "법조문/2014-11-29_제22조.txt",
+          "sha256": "4efe517c596240b33e8122d0d1acbf0c8a52377f313e8a5a7c11e6511a1c92b0"
+        }
+      ]
+    }
+  ],
+  "decree": [
+    {
+      "version": "제36220호",
+      "issued": "2026-03-24",
+      "effective_from": "2026-03-24",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284737&efYd=20260324&ancYd=20260324&ancNo=36220&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2026-03-24_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2026-03-24_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2026-03-24_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제35947호",
+      "issued": "2025-12-30",
+      "effective_from": "2026-01-02",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=281369&efYd=20260102&ancYd=20251230&ancNo=35947&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2026-01-02_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2026-01-02_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2026-01-02_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제35382호",
+      "issued": "2025-03-12",
+      "effective_from": "2025-03-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=269717&efYd=20250312&ancYd=20250312&ancNo=35382&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2025-03-12_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2025-03-12_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2025-03-12_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제34815호",
+      "issued": "2024-08-06",
+      "effective_from": "2024-08-07",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=264745&efYd=20240807&ancYd=20240806&ancNo=34815&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2024-08-07_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2024-08-07_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2024-08-07_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제34657호",
+      "issued": "2024-07-02",
+      "effective_from": "2024-07-10",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=263641&efYd=20240710&ancYd=20240702&ancNo=34657&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2024-07-10_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2024-07-10_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2024-07-10_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제34569호",
+      "issued": "2024-06-11",
+      "effective_from": "2024-06-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=263143&efYd=20240621&ancYd=20240611&ancNo=34569&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2024-06-21_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2024-06-21_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2024-06-21_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제34502호",
+      "issued": "2024-05-10",
+      "effective_from": "2024-05-10",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=262531&efYd=20240510&ancYd=20240510&ancNo=34502&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2024-05-10_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2024-05-10_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2024-05-10_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제33494호",
+      "issued": "2023-05-30",
+      "effective_from": "2024-01-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=251269&efYd=20240101&ancYd=20230530&ancNo=33494&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2024-01-01_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2024-01-01_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2024-01-01_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제34011호",
+      "issued": "2023-12-19",
+      "effective_from": "2023-12-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257097&efYd=20231221&ancYd=20231219&ancNo=34011&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2023-12-21_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2023-12-21_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2023-12-21_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제33959호",
+      "issued": "2023-12-12",
+      "effective_from": "2023-12-21",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=256823&efYd=20231221&ancYd=20231212&ancNo=33959&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2023-12-21_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2023-12-21_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2023-12-21_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제33140호",
+      "issued": "2022-12-27",
+      "effective_from": "2022-12-27",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246939&efYd=20221227&ancYd=20221227&ancNo=33140&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2022-12-27_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2022-12-27_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2022-12-27_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제32274호",
+      "issued": "2021-12-28",
+      "effective_from": "2021-12-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=238355&efYd=20211230&ancYd=20211228&ancNo=32274&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제13조",
+          "file": "법조문/2021-12-30_제13조.txt",
+          "sha256": "7a4b0ac35f215bf4f4416007a787a08ddb12c0fb271640072f134f605bdc1941"
+        },
+        {
+          "article": "제50조",
+          "file": "법조문/2021-12-30_제50조.txt",
+          "sha256": "9eaa22161678fe4ef01821a32406d9a970254d5f04d13bed8655d411c165768a"
+        },
+        {
+          "article": "제84조",
+          "file": "법조문/2021-12-30_제84조.txt",
+          "sha256": "02ace3e2b6d40f126484eaeb9656003965193ab536bb028f81e8289117a63f0e"
+        }
+      ]
+    },
+    {
+      "version": "제31642호",
+      "issued": "2021-04-20",
+      "effective_from": "2021-05-20",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=231647&efYd=20210520&ancYd=20210420&ancNo=31642&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2021-05-20_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2021-05-20_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2021-05-20_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제31642호",
+      "issued": "2021-04-20",
+      "effective_from": "2021-04-20",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=231647&efYd=20210420&ancYd=20210420&ancNo=31642&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2021-04-20_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2021-04-20_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2021-04-20_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제31380호",
+      "issued": "2021-01-05",
+      "effective_from": "2021-01-05",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=227431&efYd=20210105&ancYd=20210105&ancNo=31380&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2021-01-05_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2021-01-05_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2021-01-05_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제31053호",
+      "issued": "2020-09-29",
+      "effective_from": "2020-10-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=221945&efYd=20201001&ancYd=20200929&ancNo=31053&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-10-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-10-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-10-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제30934호",
+      "issued": "2020-08-11",
+      "effective_from": "2020-08-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=220795&efYd=20200812&ancYd=20200811&ancNo=30934&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-08-12_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-08-12_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-08-12_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제30893호",
+      "issued": "2020-08-04",
+      "effective_from": "2020-08-05",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=220467&efYd=20200805&ancYd=20200804&ancNo=30893&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-08-05_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-08-05_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-08-05_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제30790호",
+      "issued": "2020-06-16",
+      "effective_from": "2020-07-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219641&efYd=20200701&ancYd=20200616&ancNo=30790&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-07-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-07-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-07-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제30790호",
+      "issued": "2020-06-16",
+      "effective_from": "2020-06-16",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219641&efYd=20200616&ancYd=20200616&ancNo=30790&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-06-16_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-06-16_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-06-16_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제30509호",
+      "issued": "2020-03-03",
+      "effective_from": "2020-03-03",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215085&efYd=20200303&ancYd=20200303&ancNo=30509&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2020-03-03_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2020-03-03_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2020-03-03_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제29618호",
+      "issued": "2019-03-12",
+      "effective_from": "2019-03-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=208040&efYd=20190319&ancYd=20190312&ancNo=29618&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2019-03-19_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2019-03-19_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2019-03-19_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제29618호",
+      "issued": "2019-03-12",
+      "effective_from": "2019-03-12",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=208040&efYd=20190312&ancYd=20190312&ancNo=29618&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2019-03-12_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2019-03-12_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2019-03-12_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제29476호",
+      "issued": "2019-01-08",
+      "effective_from": "2019-01-08",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=206624&efYd=20190108&ancYd=20190108&ancNo=29476&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2019-01-08_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2019-01-08_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2019-01-08_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제29269호",
+      "issued": "2018-10-30",
+      "effective_from": "2018-11-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205083&efYd=20181101&ancYd=20181030&ancNo=29269&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2018-11-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2018-11-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2018-11-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제28807호",
+      "issued": "2018-04-17",
+      "effective_from": "2018-04-17",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=203284&efYd=20180417&ancYd=20180417&ancNo=28807&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2018-04-17_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2018-04-17_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2018-04-17_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제28471호",
+      "issued": "2017-12-12",
+      "effective_from": "2018-01-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=199587&efYd=20180101&ancYd=20171212&ancNo=28471&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2018-01-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2018-01-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2018-01-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제28352호",
+      "issued": "2017-09-29",
+      "effective_from": "2017-10-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197779&efYd=20171019&ancYd=20170929&ancNo=28352&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2017-10-19_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2017-10-19_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2017-10-19_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제28197호",
+      "issued": "2017-07-17",
+      "effective_from": "2017-07-19",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=194851&efYd=20170719&ancYd=20170717&ancNo=28197&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2017-07-19_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2017-07-19_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2017-07-19_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제27529호",
+      "issued": "2016-09-29",
+      "effective_from": "2017-07-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=186736&efYd=20170701&ancYd=20160929&ancNo=27529&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2017-07-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2017-07-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2017-07-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제27751호",
+      "issued": "2016-12-30",
+      "effective_from": "2017-01-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=190455&efYd=20170101&ancYd=20161230&ancNo=27751&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2017-01-01_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2017-01-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2017-01-01_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제27534호",
+      "issued": "2016-09-29",
+      "effective_from": "2016-09-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=186773&efYd=20160930&ancYd=20160929&ancNo=27534&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2016-09-30_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2016-09-30_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2016-09-30_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제27529호",
+      "issued": "2016-09-29",
+      "effective_from": "2016-09-30",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=186736&efYd=20160930&ancYd=20160929&ancNo=27529&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2016-09-30_제9조.txt",
+          "sha256": "e9e7595c83618d6689ae06099ad924420e2c0d93ddd929b6ac0569461a327126"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2016-09-30_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2016-09-30_제61조.txt",
+          "sha256": "ee8ff6a7bf507f6e710483971eab4ce502f35223bf73e2b9c7be00ec8b912679"
+        }
+      ]
+    },
+    {
+      "version": "제27299호",
+      "issued": "2016-06-30",
+      "effective_from": "2016-07-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=184316&efYd=20160701&ancYd=20160630&ancNo=27299&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2016-07-01_제9조.txt",
+          "sha256": "5f771ee95f2215b13c1b419ba5f63d95184b68754d40666e2e9e55330168c20b"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2016-07-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2016-07-01_제61조.txt",
+          "sha256": "5549b1b9e2c44a9b80141c11f4c530b8b3313db847b424c3ab0f89975be0a366"
+        }
+      ]
+    },
+    {
+      "version": "제27115호",
+      "issued": "2016-04-29",
+      "effective_from": "2016-04-29",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=182830&efYd=20160429&ancYd=20160429&ancNo=27115&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2016-04-29_제9조.txt",
+          "sha256": "5f771ee95f2215b13c1b419ba5f63d95184b68754d40666e2e9e55330168c20b"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2016-04-29_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2016-04-29_제61조.txt",
+          "sha256": "5549b1b9e2c44a9b80141c11f4c530b8b3313db847b424c3ab0f89975be0a366"
+        }
+      ]
+    },
+    {
+      "version": "제27034호",
+      "issued": "2016-03-08",
+      "effective_from": "2016-03-08",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=181622&efYd=20160308&ancYd=20160308&ancNo=27034&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2016-03-08_제9조.txt",
+          "sha256": "5f771ee95f2215b13c1b419ba5f63d95184b68754d40666e2e9e55330168c20b"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2016-03-08_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2016-03-08_제61조.txt",
+          "sha256": "5549b1b9e2c44a9b80141c11f4c530b8b3313db847b424c3ab0f89975be0a366"
+        }
+      ]
+    },
+    {
+      "version": "제25840호",
+      "issued": "2014-12-09",
+      "effective_from": "2015-01-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164847&efYd=20150101&ancYd=20141209&ancNo=25840&chrClsCd=010202&ancYnChk=0",
+      "articles": [
+        {
+          "article": "제9조",
+          "file": "법조문/2015-01-01_제9조.txt",
+          "sha256": "5f771ee95f2215b13c1b419ba5f63d95184b68754d40666e2e9e55330168c20b"
+        },
+        {
+          "article": "제10조",
+          "file": "법조문/2015-01-01_제10조.txt",
+          "sha256": "ad4c291ab291287e6236d91b666d193baba94f0e154990210247072c4d0b8c30"
+        },
+        {
+          "article": "제61조",
+          "file": "법조문/2015-01-01_제61조.txt",
+          "sha256": "5549b1b9e2c44a9b80141c11f4c530b8b3313db847b424c3ab0f89975be0a366"
+        }
+      ]
+    }
+  ],
+  "notice_tables": {
+    "2015-10-07": {
+      "version": "제2015-14호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000028441&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2015-14&prmlYd=20151007&efYd=20151007",
+      "file": "법조문/2015-10-07_과징금고시_부과기준표.txt",
+      "sha256": "cd285a3c0d7700dd74bc06a2d305bd1f05eac576789930b02ab4f7c58f71644b",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=24841737",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=24841738"
+    },
+    "2016-12-30": {
+      "version": "제2016-22호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000070829&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2016-22&prmlYd=20161230&efYd=20161230",
+      "file": "법조문/2016-12-30_과징금고시_부과기준표.txt",
+      "sha256": "cd285a3c0d7700dd74bc06a2d305bd1f05eac576789930b02ab4f7c58f71644b",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=27992571",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=27992581"
+    },
+    "2017-11-30": {
+      "version": "제2017-21호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000103973&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2017-21&prmlYd=20171130&efYd=20171130",
+      "file": "법조문/2017-11-30_과징금고시_부과기준표.txt",
+      "sha256": "7772946bd1af1fb253ea8a2f75d3a6f6cc14403c1cf02703188f7d4261c8c0bf",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=32418121",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=32418006"
+    },
+    "2021-12-30": {
+      "version": "제2021-50호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000207439&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2021-50&prmlYd=20211229&efYd=20211230",
+      "file": "법조문/2021-12-30_과징금고시_부과기준표.txt",
+      "sha256": "6c023aa9e203addbdb2bc006ba78606257ad01fe05f7b833ced7223f2060403d",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=111197417",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=111197419"
+    },
+    "2024-08-28": {
+      "version": "제2024-21호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000246412&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2024-21&prmlYd=20240828&efYd=20240828",
+      "file": "법조문/2024-08-28_과징금고시_부과기준표.txt",
+      "sha256": "6c023aa9e203addbdb2bc006ba78606257ad01fe05f7b833ced7223f2060403d",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143868729",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=143868731"
+    },
+    "2026-04-30": {
+      "version": "제2026-3호",
+      "url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000278442&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2026-3&prmlYd=20260430&efYd=20260430",
+      "file": "법조문/2026-04-30_과징금고시_부과기준표.txt",
+      "sha256": "e97a26eb646110489f4184d1b8a065df6ad6eabdfe9ea59dbea37cbf740fdb34",
+      "rate_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163953447",
+      "amount_image_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163953449"
+    }
+  }
+}

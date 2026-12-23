@@ -1,0 +1,96 @@
+{
+ "title": "과징금 부과 세부기준 등에 관한 고시 (공정거래위원회 고시)",
+ "source": "국가법령정보센터 행정규칙 연혁 (https://www.law.go.kr/LSW/admRulHstListR.do, admRulSeq=2100000278442 의 연혁 목록). 본문은 text_url(HTML)에서 받아 문단마다 한 줄로 옮김.",
+ "fetched": "2026-11-24",
+ "scope": "의결일 2016-02-15 ~ 2026-10-01 대상 의결을 덮는 2015~2026년 판 6개. 그 사이 다른 판은 연혁 목록에 없음. 제2010-9호는 earlier_versions에 따로 저장(계산기 대상 아님).",
+ "not_included": "[별표] 세부평가 기준표(첨부 파일)는 본문에 들어 있지 않음. 계산 규칙(Ⅳ.2.~Ⅳ.5.)은 본문에 있음. 원문 화면의 특수문자 깨짐(예: 2015-14호 \"임원?종업원\")은 국가법령정보센터 본문 그대로임.",
+ "gaps": [
+  {
+   "id": "별표",
+   "what": "[별표] 세부평가 기준표(첨부 파일)가 저장한 본문에 없음. 계산 규칙(Ⅳ.2.~Ⅳ.5.)은 본문에 있어 계산기는 영향받지 않음.",
+   "fallback": "각 의결서가 인용·적용한 평가 결과(점수·등급)를 의결서 원문에서 읽음. 계산기는 별표를 계산하지 않음."
+  },
+  {
+   "id": "제2010-9호",
+   "status": "본문은 받았으나 계산기가 다루지 않음",
+   "what": "제2010-9호(시행 2010-10-20)는 2015-14호 부칙 ② 단서(소급적용이 피심인에게 불리하면 예외)에 따라 시험 세트 의결서 2건에 적용됐음. 이 판은 기본과징금 → 의무적 조정과징금 → 임의적 조정과징금 → 부과과징금 구조로, 산정기준·1차·2차 조정 구조(2015-14호~)와 다름.",
+   "fallback": "계산기 VERSIONS에 넣지 않음. 두 의결의 계산은 의결서가 직접 인용한 표·금액을 그대로 씀(재현 사례에는 들어 있지 않음). 본문은 earlier_versions에 저장."
+  }
+ ],
+ "versions": [
+  {
+   "version": "제2015-14호",
+   "issued": "2015-10-07",
+   "effective_from": "2015-10-07",
+   "file": "2015-10-07_과징금고시.txt",
+   "sha256": "9071e7a0aefae92f2f29824ee39f624856226f8919d7e057c36b8244aa11f77e",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000028441",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000028441&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2015-14&prmlYd=20151007&efYd=20151007",
+   "transition": "② 시행일 이전의 행위에도 적용(소급적용이 피심인에게 불리하면 예외)"
+  },
+  {
+   "version": "제2016-22호",
+   "issued": "2016-12-30",
+   "effective_from": "2016-12-30",
+   "file": "2016-12-30_과징금고시.txt",
+   "sha256": "5cc1b7271e8c08d08162dc6d0734cf53fa5e63ed8a0b79772b05a46d790e2e60",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000070829",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000070829&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2016-22&prmlYd=20161230&efYd=20161230",
+   "transition": "③ 시행 후 심의되는 모든 사건에 적용(이의신청·과징금 재산정 제외)"
+  },
+  {
+   "version": "제2017-21호",
+   "issued": "2017-11-30",
+   "effective_from": "2017-11-30",
+   "file": "2017-11-30_과징금고시.txt",
+   "sha256": "65dc7f9a6e7fd9796d82e476ba91206a134290ba25894295d9a56abbad642482",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000103973",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000103973&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2017-21&prmlYd=20171130&efYd=20171130",
+   "transition": "③ 시행 후 심의되는 모든 사건에 적용. 다만 Ⅳ.2. 개정규정은 시행 후 종료된 위반행위부터"
+  },
+  {
+   "version": "제2021-50호",
+   "issued": "2021-12-29",
+   "effective_from": "2021-12-30",
+   "file": "2021-12-30_과징금고시.txt",
+   "sha256": "47af077736a6237b59e2c0c925d406b341588c6444d134d83c3ad51d995fca7d",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000207439",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000207439&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2021-50&prmlYd=20211229&efYd=20211230",
+   "transition": "제2조 시행 전에 종료된 위반행위는 종전 규정(Ⅳ.3.다.(3)만 예외)"
+  },
+  {
+   "version": "제2024-21호",
+   "issued": "2024-08-28",
+   "effective_from": "2024-08-28",
+   "file": "2024-08-28_과징금고시.txt",
+   "sha256": "30514ed25ce45480ac133e00356ea8b3ba218ca09742d2bc4ef20fb435472f1d",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000246412",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000246412&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2024-21&prmlYd=20240828&efYd=20240828",
+   "transition": "제2조 일부 조항 적용례만 있음(일반 경과 규정 없음)"
+  },
+  {
+   "version": "제2026-3호",
+   "issued": "2026-04-30",
+   "effective_from": "2026-04-30",
+   "file": "2026-04-30_과징금고시.txt",
+   "sha256": "cc11c97ebbe7fe3a7c346dc562e712de62ae70851dae1371b6728d3fa5c07a0d",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278442",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000278442&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2026-3&prmlYd=20260430&efYd=20260430",
+   "transition": "제2조 시행 전에 종료된 위반행위는 종전 규정"
+  }
+ ],
+ "earlier_versions": [
+  {
+   "version": "제2010-9호",
+   "issued": "2010-10-20",
+   "effective_from": "2010-10-20",
+   "file": "2010-10-20_과징금고시.txt",
+   "sha256": "f9e3a2f83ee2e22e063aeec16aee5092016413fe1cb96ce69c0926de0759348a",
+   "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2000000014864",
+   "text_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2000000014864&admRulId=27230&joTpYn=N&languageType=KO&chrClsCd=010201&prmlNo=2010-9&prmlYd=20101020&efYd=20101020",
+   "fetched": "2026-11-24",
+   "calculator": "not modelled",
+   "transition": "② 시행일 이전의 행위에도 적용(소급적용이 피심인에게 불리하면 예외)"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+data/work/
+data/cache/
+data/gold/
+data/verify/
+data/review/
+data/db/
+data/rules/재현사례.jsonl
+data/rules/재현사례_원문확인.json
+data/codebook/reason_freq.csv
+data/rules/T2_복수정답.json
+data/rules/고시_적용판_지정.json
+data/rules/T4_복수정답_시험.json
+data/release/

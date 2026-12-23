@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root { --ink:#111827; --sub:#4b5563; --line:#d1d5db; --blue:#1d4ed8; --blue-bg:#eff6ff; --mark:#fde047; --ok:#047857; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:var(--ink); font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; font-size:16px; line-height:1.6; }
+.app { display:flex; height:100vh; }
+.src { flex:1 1 55%; overflow:auto; padding:20px 28px; border-right:2px solid var(--line); }
+.src h2 { font-size:15px; color:var(--sub); margin:18px 0 6px; }
+.src .page { white-space:pre-wrap; font-size:15px; line-height:1.8; border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+.src .page.missing { background:#fef2f2; }
+mark, .peek .q { background:var(--mark); color:inherit; padding:1px 0; }
+.src pre.full { white-space:pre-wrap; font:inherit; font-size:15px; line-height:1.8; margin:0; }
+.tools { display:flex; gap:8px; margin:0 0 12px; flex-wrap:wrap; }
+.tools button { font-size:16px; padding:8px 14px; border:2px solid var(--blue); color:var(--blue); background:#fff; border-radius:10px; font-weight:700; }
+.tools button.on { background:var(--blue); color:#fff; }
+.rep { color:var(--sub); font-weight:700; margin:0 0 8px; }
+.side { flex:1 1 45%; overflow:auto; padding:20px 28px; }
+.top { display:flex; justify-content:space-between; align-items:baseline; }
+.progress { font-size:28px; font-weight:800; }
+.meta { color:var(--sub); margin:6px 0 2px; }
+.field { font-size:22px; font-weight:800; margin:2px 0 14px; }
+.value { white-space:pre-wrap; font-size:26px; font-weight:800; border:2px solid var(--ink); border-radius:12px; padding:16px 18px; margin-bottom:16px; word-break:keep-all; }
+button { font:inherit; cursor:pointer; }
+details { border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin-bottom:8px; }
+summary { cursor:pointer; font-weight:700; }
+details pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+select { max-width:100%; padding:6px 10px; font:inherit; margin:4px 0 10px; }
+.big:disabled { opacity:.55; cursor:default; }
+.big { display:block; width:100%; text-align:left; font-size:22px; font-weight:700; padding:16px 18px; margin:0 0 10px; background:#fff; color:var(--ink); border:2px solid var(--ink); border-radius:12px; white-space:pre-wrap; word-break:keep-all; }
+.big:hover { background:var(--blue-bg); border-color:var(--blue); }
+.big.sel { background:var(--blue); color:#fff; border-color:var(--blue); }
+.big small { font-weight:600; opacity:.8; margin-right:8px; }
+.row { display:flex; gap:8px; margin:10px 0; }
+.row input { flex:1; font:inherit; font-size:18px; padding:12px; border:2px solid var(--line); border-radius:10px; }
+.row button, .nav button { font-size:17px; padding:10px 16px; border:2px solid var(--ink); background:#fff; border-radius:10px; font-weight:700; }
+textarea { width:100%; font:inherit; font-size:16px; padding:10px; border:2px solid var(--line); border-radius:10px; min-height:70px; }
+label { display:block; font-weight:700; margin:14px 0 4px; }
+.nav { display:flex; gap:8px; margin-top:18px; flex-wrap:wrap; }
+.nav .dl { background:var(--blue); color:#fff; border-color:var(--blue); }
+.hint { color:var(--sub); font-size:14px; margin-top:12px; }
+.saved { color:var(--ok); font-weight:700; }
+@media (max-width:900px) { .app { flex-direction:column; height:auto; } .src { max-height:50vh; border-right:0; border-bottom:2px solid var(--line); } }
+</style>
+</head>
+<body>
+<div class="app">
+  <section class="src" id="src"></section>
+  <section class="side">
+    <div class="top"><div class="progress" id="progress"></div><div id="status" class="saved"></div></div>
+    <div class="meta" id="meta"></div>
+    <div class="field" id="field"></div>
+    <div class="tools" id="tools"></div>
+    <div id="body"></div>
+    <label for="note">메모 (선택)</label>
+    <textarea id="note"></textarea>
+    <div class="nav">
+      <button id="prev">← 이전</button>
+      <button id="next">다음 →</button>
+      <button id="dl" class="dl">결과 내려받기</button>
+    </div>
+    <div class="hint" id="hint"></div>
+  </section>
+</div>
+<script>
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const items = DATA.items, mode = DATA.mode, STORE = 'kab-review:' + DATA.title + ':' + DATA.bundle_id;
+const audit = mode !== 'adjudicate', spot = mode === 'spot';
+let idx = 0, results = {}, notes = {}, peeks = {}, peekNow = false, fullNow = false;
+
+function load() {
+  try { const oldKeys = (DATA.previous_bundle_ids || []).map(id => 'kab-review:' + DATA.title + ':' + id);
+        const raw = [STORE, ...oldKeys].map(k => localStorage.getItem(k)).find(Boolean);
+        const s = JSON.parse(raw || 'null');
+        if (s) { results = s.results || {}; notes = s.notes || {}; peeks = s.peeks || {};
+                 idx = Math.min(s.idx || 0, Math.max(items.length - 1, 0)); } } catch (e) {}
+}
+function save() {
+  try { localStorage.setItem(STORE, JSON.stringify({results, notes, peeks, idx})); $('status').textContent = '저장됨'; }
+  catch (e) { $('status').textContent = ''; }
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function render() {
+  if (!items.length) { $('progress').textContent = '0 / 0'; return; }
+  const it = items[idx], r = results[it.key];
+  $('progress').textContent = (idx + 1) + ' / ' + items.length;
+  $('meta').textContent = it.decision_no + ' · ' + it.respondent;
+  $('field').textContent = it.field;
+  const src = $('src'); src.innerHTML = '';
+  document.body.classList.toggle('peek', audit && peekNow);
+  const tools = $('tools'); tools.innerHTML = '';
+  if (audit && !it.status) {
+    const t1 = el('button', peekNow ? 'on' : '', '인용 위치 보기'), t2 = el('button', fullNow ? 'on' : '', '전체 원문 보기');
+    t1.onclick = () => { peekNow = !peekNow; if (peekNow && !results[it.key]) peeks[it.key] = true; save(); render(); };
+    t2.onclick = () => { fullNow = !fullNow; render(); };
+    tools.appendChild(t1); tools.appendChild(t2);
+  }
+  if (audit && fullNow && !it.status) {
+    src.appendChild(el('h2', '', '결정 전체 원문 (' + it.decision_no + ')'));
+    src.appendChild(el('pre', 'full', DATA.texts[it.decision_no]));
+  } else {
+    if (it.repeats > 1) src.appendChild(el('div', 'rep', '같은 인용이 ' + it.repeats + '곳에 있음 — 아래에 모두 보여 줍니다'));
+    it.blocks.forEach((b, i) => {
+      const hl = audit ? '(인용 위치 보기를 누르면 노란색)' : '(인용한 곳은 노란색)';
+      src.appendChild(el('h2', '', b.found ? '원문 ' + (it.blocks.length > 1 ? (i + 1) + ' ' : '') + hl
+                                           : '원문에서 인용을 찾지 못함 — 인용 그대로'));
+      const p = el('div', 'page' + (b.found ? '' : ' missing')); p.innerHTML = b.html; src.appendChild(p);
+    });
+  }
+  const body = $('body'); body.innerHTML = '';
+  if (it.status) {
+    body.appendChild(el('div', 'meta', it.status));
+    if (it.value) body.appendChild(el('div', 'value', it.value));
+    $('hint').textContent = '';
+  } else if (mode === 'adjudicate') {
+    body.appendChild(el('div', 'meta', '원문을 보고 맞는 값을 고르세요.'));
+    it.cands.forEach((c, i) => {
+      const b = el('button', 'big' + (r && r.chosen_value !== undefined && !r.custom && JSON.stringify(r.chosen_value) === JSON.stringify(c.value) ? ' sel' : ''));
+      b.appendChild(el('small', '', String(i + 1))); b.appendChild(document.createTextNode(c.text));
+      b.onclick = () => choose({chosen_value: c.value}); body.appendChild(b);
+    });
+    const row = el('div', 'row'), inp = el('input'); inp.id = 'free'; inp.placeholder = '직접 입력 (위 값이 모두 틀릴 때)';
+    if (r && r.custom) inp.value = r.chosen_value;
+    const quote = el('input'); quote.placeholder = '직접 입력의 원문 근거 인용';
+    if (r && r.custom) quote.value = r.quote || '';
+    const ok = el('button', '', '입력값으로 정하기');
+    const go = () => { if (inp.value.trim()) choose({chosen_value: inp.value.trim(), custom: true, quote: quote.value.trim()}); };
+    ok.onclick = go; inp.onkeydown = e => { if (e.key === 'Enter') go(); };
+    row.appendChild(inp); row.appendChild(quote); row.appendChild(ok); body.appendChild(row);
+    const u = el('button', 'big' + (r && r.error_code === 'underdetermined' ? ' sel' : ''), '원문으로 정할 수 없음');
+    u.onclick = () => choose({error_code: 'underdetermined'}); body.appendChild(u);
+    $('hint').textContent = '키보드: 1·2·3 = 후보 고르기, 0 = 정할 수 없음, ←/→ = 이동 (입력칸에 커서가 있을 땐 꺼짐)';
+  } else {
+    if (spot) {
+      DATA.intro.forEach(line => body.appendChild(el('div', 'meta', line)));
+      body.appendChild(el('div', 'field', '피심인: ' + it.respondent));
+      body.appendChild(el('div', 'meta', it.question || '아래 값이 원문에 적힌 값과 같은가요?'));
+    }
+    body.appendChild(el('div', 'value', it.value));
+    if (!spot) body.appendChild(el('div', 'meta', '원문과 비교해 이 값을 판정하세요'));
+    const examples = it.examples || [];
+    examples.forEach(example => {
+      const details = el('details');
+      details.appendChild(el('summary', '', example.task + ' · ' + example.item_id + ' 입력'));
+      details.appendChild(el('div', 'meta', '채점 필드 · ' + example.fields.join(', ')));
+      details.appendChild(el('pre', '', JSON.stringify(example.input, null, 2)));
+      body.appendChild(details);
+    });
+    const target = el('select'); target.id = 'item-target';
+    if (spot) { /* no item picker in the spot check */ }
+    else if (examples.length) {
+      const label = el('label', '', '문항 오류를 기록할 문항'); label.htmlFor = target.id;
+      body.appendChild(label);
+      const placeholder = el('option', '', '문항 선택'); placeholder.value = ''; target.appendChild(placeholder);
+      examples.forEach(example => {
+        const opt = el('option', '', example.item_id); opt.value = example.item_id; target.appendChild(opt);
+      });
+      target.value = (r && r.item_id) || (examples.length === 1 ? examples[0].item_id : '');
+      body.appendChild(target);
+    } else body.appendChild(el('div', 'meta', '이 칸으로 만든 문항이 없습니다.'));
+    const itemButtons = [];
+    DATA.errors.forEach((e, i) => {
+      const b = el('button', 'big' + (r && r.error_code === e.code ? ' sel' : ''));
+      b.appendChild(el('small', '', String(i + 1))); b.appendChild(document.createTextNode(e.label));
+      b.onclick = () => chooseAudit(e); body.appendChild(b);
+      if (e.item_error) itemButtons.push(b);
+    });
+    const updateTargets = () => itemButtons.forEach(b => { b.disabled = !target.value; });
+    target.onchange = updateTargets; updateTargets();
+    if (spot) $('hint').textContent = '키보드: 1·2·3 = 같음 / 다름 / 원문에서 못 찾음, ←/→ = 이동 (메모칸에 커서가 있을 땐 꺼짐)';
+    else $('hint').textContent = '키보드: 1~5 = 고르기(맞음 / 정답 추출 오류 / 입력에 답 누출 / 사실만으로 답이 안 정해짐 / 정답이 여럿 순서), ←/→ = 이동 (메모칸에 커서가 있을 땐 꺼짐)';
+  }
+  $('note').value = notes[it.key] || '';
+  const m = audit ? (peekNow && !fullNow ? src.querySelector('.q') : null) : src.querySelector('mark');
+  if (m) m.scrollIntoView({block: 'center'}); else src.scrollTop = 0;
+}
+
+function chooseAudit(error) {
+  const target = $('item-target');
+  if (error.item_error && (!target || !target.value)) return;
+  const part = {error_code: error.code};
+  if (error.item_error || (error.code === 'ok' && target && target.value &&
+      results[items[idx].key]?.item_id === target.value)) part.item_id = target.value;
+  choose(part);
+}
+function choose(part) {
+  const it = items[idx];
+  if (!it || it.status) return;
+  results[it.key] = Object.assign({key: it.key, note: $('note').value, reviewed_at: new Date().toISOString()}, part);
+  notes[it.key] = $('note').value;
+  if (audit) results[it.key].peeked = !!peeks[it.key];
+  else results[it.key].custom = !!part.custom;
+  if (idx < items.length - 1) idx++;
+  peekNow = false; fullNow = false; save(); render();
+}
+function go(d) { const n = idx + d; if (n >= 0 && n < items.length) { idx = n; peekNow = false; fullNow = false; save(); render(); } }
+
+$('note').addEventListener('input', () => {
+  const it = items[idx]; notes[it.key] = $('note').value;
+  if (results[it.key]) results[it.key].note = $('note').value;
+  save();
+});
+$('prev').onclick = () => go(-1); $('next').onclick = () => go(1);
+$('dl').onclick = () => {
+  const out = items.filter(i => results[i.key]).map(i => {
+    const r = results[i.key], o = {key: r.key, mode};
+    if (r.error_code) o.error_code = r.error_code; else o.chosen_value = r.chosen_value;
+    o.note = r.note || ''; o.reviewed_at = r.reviewed_at;
+    if (audit) { o.peeked = !!r.peeked; if (r.item_id) o.item_id = r.item_id; } else { o.custom = !!r.custom; if (r.quote) o.quote = r.quote; }
+    return o; });
+  const text = JSON.stringify(out, null, 1);
+  const a = document.createElement('a');
+  a.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(text);
+  a.download = DATA.title + '_결과.json'; document.body.appendChild(a); a.click(); a.remove();
+  $('status').textContent = out.length + '건 내려받음 (' + items.length + '건 중)';
+};
+document.addEventListener('keydown', e => {
+  const t = e.target.tagName; if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || e.ctrlKey || e.metaKey) return;
+  if (e.key === 'ArrowLeft') return go(-1);
+  if (e.key === 'ArrowRight') return go(1);
+  const n = parseInt(e.key, 10); if (isNaN(n) || !items.length) return;
+  const it = items[idx];
+  if (it.status) return;
+  if (audit && n >= 1 && n <= DATA.errors.length) chooseAudit(DATA.errors[n - 1]);
+  if (mode === 'adjudicate') { if (n === 0) choose({error_code: 'underdetermined'});
+                               else if (it.cands[n - 1]) choose({chosen_value: it.cands[n - 1].value}); }
+});
+load(); render();
+</script>
+</body>
+</html>

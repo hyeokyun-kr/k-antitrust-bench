@@ -1,0 +1,26 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Hyeok Yun
+
+The data in data/ (benchmark items and answers, the development/test split, the
+test-set hash, and the saved model responses and scores) is licensed under CC BY 4.0.
+The code is licensed under the MIT License (see LICENSE).
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+In short: you may share and adapt the data for any purpose, including commercially,
+if you give appropriate credit, link to the license and indicate if changes were
+made. You may not add terms or technical measures that restrict others from doing
+what the license permits. The data is provided as is, without warranties.
+
+The item inputs quote decisions of the Korea Fair Trade Commission, and data/rules/
+holds the texts of the Commission's fining guidelines and of the statutes. These
+source texts are works not protected under Article 7 of the Copyright Act of the
+Republic of Korea; the license covers what was made for this benchmark.
+
+tests/fixtures/ also holds two full KFTC decision texts used by the tests, with the
+commissioners' names written as ○. Like the quoted decision text they are source
+texts under Article 7, and neither license applies to them. Material that a decision
+quotes from others (company documents, statements, press reports) keeps any rights
+it has; neither license covers it.
